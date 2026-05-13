@@ -1,4 +1,4 @@
-import {ApolloServer,gql} from "apollo-server";
+/* import {ApolloServer,gql} from "apollo-server";
 import {randomUUID} from 'node:crypto'
 
 const typeDefs = gql`
@@ -56,4 +56,4 @@ const server = new ApolloServer({
 server.listen().then(({url}) =>{
     console.log(`HTTP SERVER RUNNING ON ${url}`);
     
-})
+}) */
